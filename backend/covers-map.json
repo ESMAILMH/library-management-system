@@ -1,0 +1,146 @@
+[
+  {
+    "title": "مئة عام من العزلة",
+    "author": "غابرييل غارسيا ماركيز",
+    "category": "روايات",
+    "cover": "covers/مئة-عام-من-العزلة.jpg"
+  },
+  {
+    "title": "الأسود يليق بك",
+    "author": "أحلام مستغانمي",
+    "category": "روايات",
+    "cover": "covers/الأسود-يليق-بك.jpg"
+  },
+  {
+    "title": "ذاكرة الجسد",
+    "author": "أحلام مستغانمي",
+    "category": "روايات",
+    "cover": "covers/ذاكرة-الجسد.jpg"
+  },
+  {
+    "title": "موسم الهجرة إلى الشمال",
+    "author": "الطيب صالح",
+    "category": "روايات",
+    "cover": "covers/موسم-الهجرة-إلى-الشمال.jpg"
+  },
+  {
+    "title": "رجال في الشمس",
+    "author": "غسان كنفاني",
+    "category": "روايات",
+    "cover": "covers/رجال-في-الشمس.jpg"
+  },
+  {
+    "title": "تاريخ موجز للزمن",
+    "author": "ستيفن هوكينج",
+    "category": "علمي",
+    "cover": "covers/تاريخ-موجز-للزمن.jpg"
+  },
+  {
+    "title": "الجينات الأنانية",
+    "author": "ريتشارد دوكينز",
+    "category": "علمي",
+    "cover": "covers/الجينات-الأنانية.jpg"
+  },
+  {
+    "title": "أصل الأنواع",
+    "author": "تشارلز داروين",
+    "category": "علمي",
+    "cover": "covers/أصل-الأنواع.jpg"
+  },
+  {
+    "title": "الكون في قشرة جوز",
+    "author": "ستيفن هوكينج",
+    "category": "علمي",
+    "cover": "covers/الكون-في-قشرة-جوز.jpg"
+  },
+  {
+    "title": "لغز الكون",
+    "author": "بول ديفيز",
+    "category": "علمي",
+    "cover": "covers/لغز-الكون.jpg"
+  },
+  {
+    "title": "قصة الحضارة",
+    "author": "ول ديورانت",
+    "category": "تاريخ",
+    "cover": "covers/قصة-الحضارة.jpg"
+  },
+  {
+    "title": "تاريخ العرب",
+    "author": "فيليب حتي",
+    "category": "تاريخ",
+    "cover": "covers/تاريخ-العرب.jpg"
+  },
+  {
+    "title": "العبر",
+    "author": "ابن خلدون",
+    "category": "تاريخ",
+    "cover": "covers/العبر.jpg"
+  },
+  {
+    "title": "تاريخ ليبيا",
+    "author": "الطاهر الزاوي",
+    "category": "تاريخ",
+    "cover": "covers/تاريخ-ليبيا.jpg"
+  },
+  {
+    "title": "دروس من التاريخ",
+    "author": "ول ديورانت",
+    "category": "تاريخ",
+    "cover": "covers/دروس-من-التاريخ.jpg"
+  },
+  {
+    "title": "حكايات الأطفال",
+    "author": "الأخوان جريم",
+    "category": "أطفال",
+    "cover": "covers/حكايات-الأطفال.jpg"
+  },
+  {
+    "title": "أليس في بلاد العجائب",
+    "author": "لويس كارول",
+    "category": "أطفال",
+    "cover": "covers/أليس-في-بلاد-العجائب.jpg"
+  },
+  {
+    "title": "بينوكيو",
+    "author": "كارلو كولودي",
+    "category": "أطفال",
+    "cover": "covers/بينوكيو.jpg"
+  },
+  {
+    "title": "قصص الحيوانات",
+    "author": "كليلة ودمنة",
+    "category": "أطفال",
+    "cover": "covers/قصص-الحيوانات.jpg"
+  },
+  {
+    "title": "الأمير الصغير",
+    "author": "أنطوان دو سانت إكزوبيري",
+    "category": "أطفال",
+    "cover": "covers/الأمير-الصغير.jpg"
+  },
+  {
+    "title": "صحيح البخاري",
+    "author": "الإمام البخاري",
+    "category": "ديني",
+    "cover": "covers/صحيح-البخاري.jpg"
+  },
+  {
+    "title": "رياض الصالحين",
+    "author": "الإمام النووي",
+    "category": "ديني",
+    "cover": "covers/رياض-الصالحين.jpg"
+  },
+  {
+    "title": "تفسير ابن كثير",
+    "author": "ابن كثير",
+    "category": "ديني",
+    "cover": "covers/تفسير-ابن-كثير.jpg"
+  },
+  {
+    "title": "الرحيق المختوم",
+    "author": "صفي الرحمن المباركفوري",
+    "category": "ديني",
+    "cover": "covers/الرحيق-المختوم.jpg"
+  }
+]
